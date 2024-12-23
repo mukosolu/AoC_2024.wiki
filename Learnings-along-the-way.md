@@ -39,7 +39,7 @@ The package module provided more information with more useful examples: https://
 # 4. Channels don't quite work the way I thought
 Now I am no longer sure how I thought Go Concurrency worked but it seems like a normal run of sequential work which can be planned by the system to run on multiple CPUs in whatever sequence works best. I think I thought before that it was more "same time execution" rather than "scheduled but not dependent execution". Hmm
 
-#5. Go Modules
+# 5. Go Modules
 VSCode messed up a bit. I spent too much time trying to figure out why my go.mod file might not be working not realising there is a quirk with vscode and you have to save a file or wait for it to refresh. I also missed some vital information about replacing and requesting packages.
 
 
